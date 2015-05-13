@@ -8,9 +8,9 @@ There are different elements to OpenWWT, and they will be gradually added to Git
 ##OpenWWT Repositories
 This section describes the individual repositories that contain the source code, tools, and resources for WorldWide Telescope.
 
-###OpenWWT-WebClient
+###openwwt-webclient
 
-The [OpenWWT-WebClient](https://github.com/MSRConnections/OpenWWT-WebClient) repo contains the source code for the [web client](http://worldwidetelescope.org/webclient/) of OpenWWT, which provides a basic cross-platform, browser-based experience. Currently, Internet Explorer 11 (Windows) and Chrome (Windows, Mac) offer the best performance.
+The [openwwt-webclient](https://github.com/OpenWWT/openwwt-webclient) repo contains the source code for the [web client](http://worldwidetelescope.org/webclient/) of OpenWWT, which provides a basic cross-platform, browser-based experience. Currently, Internet Explorer 11 (Windows) and Chrome (Windows, Mac) offer the best performance.
 
 The [HTML5 SDK](http://www.worldwidetelescope.org/Developers/HTML5SDK) shows how to build custom applications using the WorldWide Telescope web client.
 
@@ -19,6 +19,6 @@ The [HTML5 SDK](http://www.worldwidetelescope.org/Developers/HTML5SDK) shows how
 Additional information will be added here as each new repository is made public.
 ###Coming Soon
 
-OpenWWT-WindowsClient
+* OpenWWT Windows Client
 
-OpenWWT-Tools
+* OpenWWT Tools
